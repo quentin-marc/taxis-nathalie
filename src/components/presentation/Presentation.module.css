@@ -1,0 +1,68 @@
+.bloc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-32);
+  align-items: center;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--arrondi-20);
+}
+
+.legende {
+  margin-top: var(--space-10);
+  font-size: var(--texte-13);
+  color: var(--couleur-texte-doux);
+}
+
+.texte h2 {
+  margin-bottom: var(--space-20);
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-32);
+  line-height: var(--interligne-titre);
+  letter-spacing: var(--approche-titre);
+  color: var(--couleur-titre);
+}
+
+.texte p {
+  margin-bottom: var(--space-14);
+  font-size: var(--texte-17);
+  line-height: var(--interligne-confort);
+  color: var(--couleur-texte-doux);
+}
+
+@media (min-width: 640px) {
+  .texte h2 {
+    font-size: var(--texte-40);
+  }
+}
+
+@media (min-width: 1024px) {
+  .bloc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-80);
+  }
+
+  /* Sur PC, la photo passe à droite, sauf quand le bloc la demande à gauche. */
+  .visuel {
+    order: 2;
+  }
+
+  .imageAGauche .visuel {
+    order: 0;
+  }
+
+  .photo {
+    aspect-ratio: 5 / 4;
+  }
+
+  .texte h2 {
+    margin-bottom: var(--space-24);
+    font-size: var(--texte-46);
+  }
+}

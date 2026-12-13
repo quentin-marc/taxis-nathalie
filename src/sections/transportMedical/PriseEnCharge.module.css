@@ -1,0 +1,29 @@
+.grille {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-28);
+}
+
+.texte {
+  margin-bottom: var(--space-16);
+  font-size: var(--texte-17);
+  line-height: var(--interligne-confort);
+  color: var(--couleur-texte);
+}
+
+.note {
+  font-size: var(--texte-14);
+  color: var(--couleur-texte-doux);
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-96);
+    align-items: start;
+  }
+
+  .texte {
+    font-size: var(--texte-20);
+  }
+}

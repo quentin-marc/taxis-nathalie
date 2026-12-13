@@ -1,0 +1,7 @@
+.conventionne {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-10);
+  font-size: var(--texte-15);
+  color: var(--couleur-discret-sur-sombre);
+}

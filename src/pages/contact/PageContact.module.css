@@ -1,0 +1,33 @@
+.telephone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-14);
+  min-height: var(--cible-min);
+  color: var(--couleur-fond);
+  text-decoration: none;
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-32);
+  letter-spacing: var(--approche-sous-titre);
+}
+
+.telephone:hover {
+  text-decoration: underline;
+}
+
+.icone {
+  width: var(--texte-28);
+  height: var(--texte-28);
+  flex-shrink: 0;
+}
+
+@media (min-width: 1024px) {
+  .telephone {
+    font-size: var(--texte-44);
+  }
+
+  .icone {
+    width: var(--texte-40);
+    height: var(--texte-40);
+  }
+}

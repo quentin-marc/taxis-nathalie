@@ -1,0 +1,38 @@
+.pastille {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-bottom: var(--space-18);
+}
+
+.carre {
+  width: var(--pastille-icone);
+  height: var(--pastille-icone);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--arrondi-12);
+  background: var(--couleur-accent);
+  color: var(--couleur-sur-accent);
+}
+
+.libelle {
+  font-size: var(--texte-13);
+  font-weight: var(--graisse-forte);
+  letter-spacing: var(--approche-surtitre);
+  text-transform: uppercase;
+  color: var(--couleur-texte-doux);
+}
+
+.pilule {
+  display: inline-block;
+  margin-bottom: var(--space-20);
+  padding: var(--space-6) var(--space-14);
+  border-radius: var(--arrondi-pilule);
+  background: var(--couleur-accent);
+  color: var(--couleur-sur-accent);
+  font-size: var(--texte-13);
+  font-weight: var(--graisse-forte);
+  letter-spacing: var(--approche-pastille);
+  text-transform: uppercase;
+}

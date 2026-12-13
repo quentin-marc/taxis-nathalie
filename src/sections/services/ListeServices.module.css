@@ -1,0 +1,24 @@
+.intitule {
+  margin: var(--space-8) 0 var(--space-12);
+  font-size: var(--texte-14);
+  font-weight: var(--graisse-forte);
+  color: var(--couleur-titre);
+}
+
+.destinations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.destination {
+  padding: var(--space-6) var(--space-14);
+  border: var(--epaisseur-filet) solid var(--couleur-bordure-pastille);
+  border-radius: var(--arrondi-pilule);
+  background: var(--couleur-fond);
+  color: var(--couleur-titre);
+  font-size: var(--texte-15);
+}

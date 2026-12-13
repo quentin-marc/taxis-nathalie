@@ -1,0 +1,40 @@
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-10);
+  min-height: var(--hauteur-bouton);
+  padding: 0 var(--space-28);
+  border-radius: var(--arrondi-pilule);
+  border: 0;
+  font-family: var(--police-texte);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-17);
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: opacity var(--duree-transition);
+}
+
+.bouton:hover {
+  opacity: 0.88;
+}
+
+.icone {
+  flex-shrink: 0;
+}
+
+.primaire {
+  background: var(--couleur-accent);
+  color: var(--couleur-sur-accent);
+}
+
+.contour {
+  background: transparent;
+  color: var(--ton-titre);
+  border: var(--epaisseur-contour) solid var(--ton-contour);
+}
+
+.pleineLargeur {
+  width: 100%;
+}
